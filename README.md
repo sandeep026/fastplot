@@ -1,6 +1,6 @@
 # `fastplot`
 
-An ultra-lightweight, high-speed 2D vector plotting library built directly on `pycairo` and `NumPy`. Designed specifically for trajectory optimization, numerical simulation diagnostics, and batch scientific reporting—without Matplotlib's startup lag, memory overhead, or GUI backend bloat.
+An ultra-lightweight, high-speed 2D vector plotting library built directly on `pycairo` and `NumPy`.
 
 ---
 
